@@ -17482,5 +17482,29 @@
     "description": "Epic Systems Corporation is seeking Infrastructure Engineers to design, build, and maintain our enterprise hosting architecture on a Madison campus. The role offers relocation assistance and opportunities across security, network, cloud, and DevOps areas.\n\nWe welcome all experience levels and provide a fast-paced environment where you can contribute to high-complexity infrastructure. The campus culture emphasizes collaboration, continuous learning, and career growth with generous relocation",
     "remote": false,
     "date_scraped": "2026-12-11"
+  },
+  {
+    "title": "Enterprise Cloud & Infrastructure Engineer",
+    "company": "Epic Systems Corporation",
+    "location": "Irvine US",
+    "salary": "Not specified",
+    "url": "https://www.jobleads.com/us/job/enterprise-cloud-infrastructure-engineer--irvine--ebb9838ef102a3b2d94079f50df7a8e5b",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "Epic Systems Corporation is hiring Infrastructure Engineers for its Hosting team, based on the company’s campus near Madison, Wisconsin. Potential areas include security, networking, network services, DevOps, cloud, storage and backup, virtualization, and Windows.\n\nA relevant bachelor’s degree, U.S. work eligibility without visa sponsorship, shift availability, and relocation to Madison are required; relocation assistance is reimbursed.",
+    "remote": false,
+    "date_scraped": "2026-12-12"
+  },
+  {
+    "title": "Coinbase: Security Engineer, Infrastructure",
+    "company": "",
+    "location": "Anywhere In The World",
+    "salary": "Not specified",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "company_url": "",
+    "source": "weworkremotely",
+    "description": "\n\nHeadquarters: Remote - USA\n\nReady to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good",
+    "remote": true,
+    "date_scraped": "2026-12-12"
   }
 ]
