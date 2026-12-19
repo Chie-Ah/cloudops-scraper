@@ -18454,5 +18454,65 @@
     "description": "Epic Systems Corporation seeks Infrastructure Engineers at its campus near Madison, Wisconsin. The team designs, builds, coordinates, and maintains complex, enterprise-scale hosting architecture, with opportunities for candidates at all experience levels and across areas such as security, networking, DevOps, cloud, virtualization, and Windows.\n\nA relevant bachelor’s degree, U.S. work eligibility without visa sponsorship, shift availability, vaccination, and relocation to Madison are required.",
     "remote": false,
     "date_scraped": "2026-12-18"
+  },
+  {
+    "title": "Forward Deployed Engineer (Remote, South Africa)",
+    "company": "IllTip",
+    "location": "None None",
+    "salary": "45000-75000 YEAR",
+    "url": "https://www.jobleads.com/us/job/forward-deployed-engineer-remote-south-africa--united-states--e16925062f1a927f68dcd6d55a17d7fc0",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "A recruitment firm is hiring on behalf of a fast-growing company that builds AI-powered software for business owners who describe the tools they need in plain language. This is a customer-facing technical support role rather than a product roadmap role. You will help non-technical customers when the platform's AI agent falls short, debugging their apps and explaining fixes clearly.\n\nResponsibilities\n\n• Work directly with customers to resolve bugs and issues involving authentication, databases, paym…\n\nEmployer: IllTip",
+    "remote": true,
+    "date_scraped": "2026-12-19"
+  },
+  {
+    "title": "Cloud Data Engineer (f/m/x)",
+    "company": "Sii Polska",
+    "location": "None None",
+    "salary": "Not specified",
+    "url": "https://nofluffjobs.com/job/cloud-data-engineer-f-m-x-sii-polska-katowice-1?auth=sign-up&redirectUrl=%2Fprofile%2Fscreenings%2FLCLR32CW&authContext=screening-training",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "Cloud Data Engineer (f/m/x)",
+    "remote": true,
+    "date_scraped": "2026-12-19"
+  },
+  {
+    "title": "Fullstack .Net Cloud AWS",
+    "company": "Grupo TECDATA Engineering",
+    "location": "None None",
+    "salary": "Not specified",
+    "url": "https://jobgether.com/offer/6a3133d863c956434a79844d-fullstack-.net-cloud-aws",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "This is a fully remote job, the offer is available from: Anywhere\n\n•\nKubernetes, Docker y CI/CD.\n\n•\nAutomatización de despliegues e infraestructura como código.\n\n•\nExperiencia en AWS, Azure o GCP.\n\n•\nExperiencia 4 años\n\nUbicación: Remoto\n\nThis offer from \"Grupo TECDATA Engineering\" has been enriched by Jobgether.com and got a 0% flex score.",
+    "remote": true,
+    "date_scraped": "2026-12-19"
+  },
+  {
+    "title": "Healthcare Tech Support Engineer — Relocation Assistance",
+    "company": "Epic Systems Corporation",
+    "location": "Syracuse US",
+    "salary": "50000-80000 YEAR",
+    "url": "https://www.jobleads.com/us/job/healthcare-tech-support-engineer-relocation-assistance--city-of-syracuse--e9290a962baf8aadf7dfa5eee838f30f6",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "Epic is seeking smart, friendly computer enthusiasts to join its Computer and Technology Services team on the Madison, Wisconsin campus; relocation to the area is required and reimbursed. You will support colleagues with hardware and software needs and manage internal technology operations.\n\nThe role includes Windows and Mac deployment, endpoint security, faster support processes, and technical planning for large annual conferences.",
+    "remote": false,
+    "date_scraped": "2026-12-19"
+  },
+  {
+    "title": "Oscilar: Sr. Staff+ Infrastructure/Site Reliability Engineer (SRE)",
+    "company": "",
+    "location": "North America Only",
+    "salary": "Not specified",
+    "url": "https://weworkremotely.com/remote-jobs/oscilar-sr-staff-infrastructure-site-reliability-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "company_url": "",
+    "source": "weworkremotely",
+    "description": "\n\nHeadquarters: Remote\n\nShape the future of trust in the age of AIAt Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place.Why join us:Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer.Ownership and impact: We believe in extrem",
+    "remote": true,
+    "date_scraped": "2026-12-19"
   }
 ]
