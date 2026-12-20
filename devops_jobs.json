@@ -18514,5 +18514,65 @@
     "description": "\n\nHeadquarters: Remote\n\nShape the future of trust in the age of AIAt Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place.Why join us:Mission-driven teams: Work alongside industry veterans from Meta, Uber, Citi, and Confluent, all united by a shared goal to make the digital world safer.Ownership and impact: We believe in extrem",
     "remote": true,
     "date_scraped": "2026-12-19"
+  },
+  {
+    "title": "DevOps Engineer; EMEA Region) EMEA Region; Europe Middle East",
+    "company": "Deel",
+    "location": "None None",
+    "salary": "120000-190000 YEAR",
+    "url": "https://www.learn4good.com/jobs/online_remote/info_technology/5707827028/e/",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "Position: DevOps Engineer (EMEA Region) EMEA Region (Europe Middle East Africa)\nDev Ops Engineer (EMEA Region)\nJob details\n\nDepartment / IT DevOpsEMEA Region (Europe Middle East Africa)\nFull-time\n• * About Off Sec\n• * Founded in 2006 by the creators of Kali Linux, Off Sec (formerly known as Offensive Security) is the leading provider of continuous professional and workforce development, training, and education for cybersecurity practitioners. Off Sec’s distinct pedagogy and practical, hands-on learning help organizations fill the infosec talent gap by training their teams on today’s most criti",
+    "remote": true,
+    "date_scraped": "2026-12-20"
+  },
+  {
+    "title": "Senior Mobile & Platform Engineer - iOS/Android, KMP & DevOps",
+    "company": "M365Connect",
+    "location": "None None",
+    "salary": "Not specified",
+    "url": "https://www.kariaa.com/jobs/senior-mobile-platform-engineer-ios-android-kmp-devops-8bedd773-32f6-5108-902f-c3634fdced16",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "Location: 100% Remote\n\nEmployment: Full-time, long-term position Start date: As soon as possible after selection and agreement Salary: Based on experience, technical expertise, and level of responsibility\n\nAbout Us\n\nWe are developing a mobile application that combines real-world interactions with location and proximity technologies. Our team uses AI coding tools and autonomous coding agents to acc",
+    "remote": true,
+    "date_scraped": "2026-12-20"
+  },
+  {
+    "title": "Software Engineer, Product Infrastructure — Cloud Platform",
+    "company": "Cohere",
+    "location": "None None",
+    "salary": "280000-415000 YEAR",
+    "url": "https://euremotejobs.com/job/software-engineer-product-infrastructure-cloud-platform/",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a tea",
+    "remote": true,
+    "date_scraped": "2026-12-20"
+  },
+  {
+    "title": "Dropbox: Senior Atlassian Cloud Engineer, Jira Service Management",
+    "company": "Remote Company",
+    "location": "None None",
+    "salary": "Not specified",
+    "url": "https://devglobaljobs.com/jobs/detail/186385197",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "Dev Global Jobs summary\n\nThis listing is for a Dropbox: Senior Atlassian Cloud Engineer, Jira Service Management role at Remote Company, as a remote role. It is listed as a senior position.\n\nReading the advert, the employer asks for 9+ years of experience.\n\nSkills and tools named in the text include Python, JavaScript, REST, Jira and SaaS.\n\nThe employer does not state a salary in this listing; the DGJ Country Salary Calculator gives official average pay figures by country.\n\nDev Global Jobs found this job on We Work Remotely on Dec 6, 2026.\n• Experience: 9+ years\n• Skills named: Python, JavaScr",
+    "remote": true,
+    "date_scraped": "2026-12-20"
+  },
+  {
+    "title": "CloudOps Engineer | Remote LATAM Only",
+    "company": "SkillNice",
+    "location": "None None",
+    "salary": "Not specified",
+    "url": "https://skillnice.k9x.infinityfree.io/remote-jobs/cloudops-engineer-remote-latam-only",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "We are looking for a CloudOps Engineer to enhance cloud automation, optimize infrastructure performance, and ensure high availability for cloud environments. This role involves designing and operating highly scalable, secure, and efficient cloud infrastructures. You will work closely with DevOps, SRE, and security teams to automate cloud operations and improve system reliability. Key Responsibilities Deploy, manage, and optimize cloud environments in AWS, Azure, or GCP. Develop and maintain Infrastructure as Code (IaC) using Terraform, CloudFormation, or Pulumi. Implement cloud automation, sca",
+    "remote": true,
+    "date_scraped": "2026-12-20"
   }
 ]
