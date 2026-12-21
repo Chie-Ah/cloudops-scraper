@@ -18574,5 +18574,29 @@
     "description": "We are looking for a CloudOps Engineer to enhance cloud automation, optimize infrastructure performance, and ensure high availability for cloud environments. This role involves designing and operating highly scalable, secure, and efficient cloud infrastructures. You will work closely with DevOps, SRE, and security teams to automate cloud operations and improve system reliability. Key Responsibilities Deploy, manage, and optimize cloud environments in AWS, Azure, or GCP. Develop and maintain Infrastructure as Code (IaC) using Terraform, CloudFormation, or Pulumi. Implement cloud automation, sca",
     "remote": true,
     "date_scraped": "2026-12-20"
+  },
+  {
+    "title": "Cloud/DevOps Engineer",
+    "company": "Hiremint",
+    "location": "None None",
+    "salary": "Not specified",
+    "url": "https://1812.3z.infinityfreeapp.com/job/cloud-devops-engineer-112a64bc",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "Role overview\n\nDesign and operate cloud infrastructure for client systems using Google Cloud Platform and Kubernetes. The work focuses on building environments that can scale while maintaining security and strong performance.\nResponsibilities\n• Architect cloud infrastructure on Google Cloud Platform.\n• Operate systems and services running on Kubernetes.\n• Build infrastructure that supports growth in demand.\n• Maintain attention to system security and performance.\nRequirements\n• Experience in cloud or DevOps engineering.\n• Practical expertise with Google Cloud Platform.\n• Experience working wit",
+    "remote": true,
+    "date_scraped": "2026-12-21"
+  },
+  {
+    "title": "Network Development Engineer, IT Cloud & Infrastructure",
+    "company": "CrowdStrike, Inc.",
+    "location": "None None",
+    "salary": "70000-95000 YEAR",
+    "url": "https://app.joinhandshake.com/public/jobs/12081721",
+    "company_url": null,
+    "source": "jsearch",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-dr",
+    "remote": true,
+    "date_scraped": "2026-12-21"
   }
 ]
